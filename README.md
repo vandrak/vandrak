@@ -1,8 +1,10 @@
-# Merhaba, ben Tegretolia (`vandrak`)
+# Süleyman Arif Gürü (`vandrak`)
 
-Ölçülebilir yapay zekâ iş akışları, kural tabanlı metin denetim araçları ve az kaynakla çalışan yerel model kurulumları yapıyorum. Teknik SEO ve dijital sistemlerden geliyorum. Açık kaynak tarafında ilkem şu: araç dar kaynakta da güvenilir çalışsın, ne yaptığı ölçülebilsin, kara kutuya dayanmasın.
+İstanbul'da dijital pazarlama ve SEO uzmanı olarak çalışıyorum. Başlıca işlerim teknik ve e-ticaret SEO'su, üretken yapay zekâ aramalarında görünürlük (GEO/AEO) ve ölçümleme (GA4, Tag Manager, Search Console). İletişim kökenliyim: halkla ilişkiler okudum, SEO'ya oradan geçtim.
 
-*Hi, I'm Tegretolia. I build measurable AI workflows, rule-based text auditing tools and low-footprint local LLM setups. Background: technical SEO and digital systems. [English below](#english).*
+Burada bu işler için kendi yazdığım araçları paylaşıyorum: yapay zekânın Türkçe metinde anlamı bozup bozmadığını denetleyen kural tabanlı araçlar, ajanlar için skill altyapısı ve eski donanımda çalışan yerel model kurulumları. İlkem şu: araç dar kaynakta da güvenilir çalışsın, ne yaptığı ölçülebilsin.
+
+[Sektör Postası yazar sayfası](https://www.sektorpostasi.com/yazarlar/suleyman-arif-guru/) · [LinkedIn](https://www.linkedin.com/in/arifguru/) · [English below](#english)
 
 ## Projeler
 
@@ -18,14 +20,15 @@ turkcelint ile turkce-tetik birlikte çalışır: ikisi aynı ajana kurulunca "�
 
 ## Odak
 
-- Türkçe doğal dil işleme için kural tabanlı korkuluklar ve değerlendirme setleri
-- Agent Skill'ler ve az token harcayan yerel otomasyon
+- Teknik SEO, içerik SEO'su ve e-ticaret SEO'su (Shopify, WordPress)
+- Üretken yapay zekâ aramalarında görünürlük (GEO/AEO)
+- Türkçe metin için kural tabanlı denetim araçları ve Agent Skill'ler
 - Eski ve kısıtlı donanımda yerel model orkestrasyonu
 
 ## Siteler
 
 - [akademikkariyer.com.tr](https://www.akademikkariyer.com.tr/)
-- [sektorpostasi.com](https://www.sektorpostasi.com/)
+- [sektorpostasi.com](https://www.sektorpostasi.com/): dijital pazarlama, SEO, AEO ve basın bülteni rehberlerini yazıyorum
 
 Katkılar açık: bir ajanda denediyseniz, yanlış sonuç gördüyseniz ya da kendi GPU'nuzda ölçtüyseniz ilgili deponun issue formunu doldurun.
 
@@ -33,7 +36,11 @@ Katkılar açık: bir ajanda denediyseniz, yanlış sonuç gördüyseniz ya da k
 
 ## English
 
-I build measurable AI workflows, rule-based text auditing tools and low-footprint local LLM setups. I come from technical SEO and digital systems; my open-source rule is that a tool should run reliably under tight constraints, be measurable, and not depend on a black box.
+I'm Süleyman Arif Gürü, a digital marketing and SEO specialist based in Istanbul. I work on technical and e-commerce SEO, visibility in generative AI search (GEO/AEO), and measurement with GA4, Tag Manager and Search Console. My background is in communications: I studied public relations and moved into SEO from there.
+
+This account holds the tools I built for that work: rule-based checks that catch an AI rewrite changing the meaning of Turkish text, skill routing for AI agents, and local LLM setups on old hardware. My rule: a tool should run reliably under tight constraints and be measurable.
+
+[Author page on Sektör Postası](https://www.sektorpostasi.com/yazarlar/suleyman-arif-guru/) · [LinkedIn](https://www.linkedin.com/in/arifguru/)
 
 | Project | What it does |
 |---|---|
