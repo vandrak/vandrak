@@ -13,6 +13,7 @@ Burada bu işler için kendi yazdığım araçları paylaşıyorum: yapay zekân
 | [**turkcelint**](https://github.com/vandrak/turkcelint) | Yapay zekâ Türkçe bir metni düzeltirken sayıyı, tarihi, olumsuzluğu, koşulu ya da "yapılabilir"i "yapmalısınız"a çevirdiyse yakalar. Agent Skill + bağımlılıksız Python CLI. | `python skills/turkcelint/scripts/turkcelint.py examples/kaynak.txt examples/cikti.txt` |
 | [**turkce-tetik**](https://github.com/vandrak/turkce-tetik) | Türkçe yazdığınız isteği kurulu skill'lerle eşleştirip ajana doğru skill'i söyler. Eşleşme yoksa tek token eklemez. Bağımlılıksız Node kancası. | `node examples/dene.js "metni sadeleştir"` |
 | [**2gb-vram-llm-orchestrator**](https://github.com/vandrak/2gb-vram-llm-orchestrator) | 2014 yapımı 2 GB'lık bir GPU'da 5 yerel model profili, boşta 0 MiB VRAM, ölçümlü KV önbelleği testleri. | `python3 src/draft_and_patch.py --self-test` |
+| [**Mercek SEO**](https://chromewebstore.google.com/detail/mercek-seo-%E2%80%93-seo-checker/iklpmejdedoblcdhgddgdpghledlkeag) | Açık olan sayfanın SEO durumunu tek tıkla çıkaran ücretsiz Chrome eklentisi: meta, başlıklar, yapılandırılmış veri, ham HTML ile render farkı, hreflang, yapay zekâ botları ve llms.txt. | [Chrome Web Mağazası](https://chromewebstore.google.com/detail/mercek-seo-%E2%80%93-seo-checker/iklpmejdedoblcdhgddgdpghledlkeag) · [4.2 yazısı](https://www.sektorpostasi.com/mercek-seo-4-2-yayinda/) |
 
 turkcelint ile turkce-tetik birlikte çalışır: ikisi aynı ajana kurulunca "çeviri kokuyor, düzelt" gibi bir istek ek ayar gerekmeden turkcelint'e gider. Ayrı ayrı da kullanılabilirler.
 
@@ -27,7 +28,7 @@ turkcelint ile turkce-tetik birlikte çalışır: ikisi aynı ajana kurulunca "�
 
 ## Siteler
 
-- [akademikkariyer.com.tr](https://www.akademikkariyer.com.tr/)
+- [akademikkariyer.com.tr](https://www.akademikkariyer.com.tr/): akademik iş ilanları; doçentlik, akademik maaş ve teşvik hesaplama araçları
 - [sektorpostasi.com](https://www.sektorpostasi.com/): dijital pazarlama, SEO, AEO ve basın bülteni rehberlerini yazıyorum
 
 Katkılar açık: bir ajanda denediyseniz, yanlış sonuç gördüyseniz ya da kendi GPU'nuzda ölçtüyseniz ilgili deponun issue formunu doldurun.
@@ -47,5 +48,8 @@ This account holds the tools I built for that work: rule-based checks that catch
 | [**turkcelint**](https://github.com/vandrak/turkcelint) | Catches an AI rewrite of Turkish text that changed a number, a date, a negation, a condition, or turned "may" into "must". Agent Skill + zero-dependency Python CLI. |
 | [**turkce-tetik**](https://github.com/vandrak/turkce-tetik) | Matches a Turkish prompt to the installed skills and tells the agent which one fits. Adds nothing when there is no match. Zero-dependency Node hook. |
 | [**2gb-vram-llm-orchestrator**](https://github.com/vandrak/2gb-vram-llm-orchestrator) | 5 local model profiles on a 2014 2 GB GPU, 0 MiB idle VRAM, measured KV cache tests. |
+| [**Mercek SEO**](https://chromewebstore.google.com/detail/mercek-seo-%E2%80%93-seo-checker/iklpmejdedoblcdhgddgdpghledlkeag) | Free Chrome extension that audits the open page in one click: meta tags, headings, structured data, raw vs rendered HTML, hreflang, AI crawlers and llms.txt. [Chrome Web Store](https://chromewebstore.google.com/detail/mercek-seo-%E2%80%93-seo-checker/iklpmejdedoblcdhgddgdpghledlkeag) |
+
+Sites I run: [sektorpostasi.com](https://www.sektorpostasi.com/) (Turkish digital marketing, SEO and AEO guides) and [akademikkariyer.com.tr](https://www.akademikkariyer.com.tr/) (Turkish academic job listings and career calculators).
 
 Each README has a copy-paste setup prompt for your AI agent and an `llms.txt`. Agent reports, wrong-result examples and hardware measurements are welcome through the issue forms.
