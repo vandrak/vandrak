@@ -19,7 +19,7 @@ Burada bu işler için kendi yazdığım araçları paylaşıyorum: yapay zekân
 
 ### Yapay zekâ kodlama ajanları için araçlar
 
-Hepsi SKILL.md biçiminde, yalnız Python standart kütüphanesiyle çalışır; tek kurulum betiğiyle Claude Code, Codex CLI, Gemini CLI, OpenCode, Cursor, Copilot CLI ve Antigravity'ye kurulur.
+Hepsi SKILL.md biçiminde, yalnız Python standart kütüphanesiyle çalışır; tek kurulum betiğiyle Claude Code, Codex CLI, Gemini CLI, OpenCode, Cursor ve Copilot CLI'ye kurulur (skill-evrim dışındakiler Antigravity'ye de).
 
 | Proje | Ne yapar |
 |---|---|
@@ -66,7 +66,7 @@ This account holds the tools I built for that work: rule-based checks that catch
 | [**2gb-vram-llm-orchestrator**](https://github.com/vandrak/2gb-vram-llm-orchestrator) | 5 local model profiles on a 2014 2 GB GPU, 0 MiB idle VRAM, measured KV cache tests. |
 | [**Mercek SEO**](https://chromewebstore.google.com/detail/mercek-seo-%E2%80%93-seo-checker/iklpmejdedoblcdhgddgdpghledlkeag) | Free Chrome extension that audits the open page in one click: meta tags, headings, structured data, raw vs rendered HTML, hreflang, AI crawlers and llms.txt. [Chrome Web Store](https://chromewebstore.google.com/detail/mercek-seo-%E2%80%93-seo-checker/iklpmejdedoblcdhgddgdpghledlkeag) |
 
-**Tools for AI coding agents.** All are SKILL.md skills on the Python standard library, installed by one script into Claude Code, Codex CLI, Gemini CLI, OpenCode, Cursor, Copilot CLI and Antigravity.
+**Tools for AI coding agents.** All are SKILL.md skills on the Python standard library, installed by one script into Claude Code, Codex CLI, Gemini CLI, OpenCode, Cursor and Copilot CLI (all but skill-evrim also into Antigravity).
 
 | Project | What it does |
 |---|---|
